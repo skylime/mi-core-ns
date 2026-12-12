@@ -42,6 +42,7 @@ for url in args.url.split():
 
 		ZipFile(BytesIO(req.content)).extractall(nsdir)
 
+		subprocess.check_output(['nsd-checkconf', f"{nsdir}/nsd.conf"], stderr=subprocess.STDOUT)
 		subprocess.check_output(['nsd-control', 'reconfig'])
 		subprocess.check_output(['nsd-control', 'reload'])
 		cache[url] = req.headers.get('etag')
