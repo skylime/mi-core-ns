@@ -20,6 +20,7 @@
 		"ssh_host_dsa_key":     {"type": "text", "description": "private SSH dsa key for the host daemon"},
 		"ssh_host_dsa_key.pub": {"type": "text", "description": "public SSH dsa key for the host daemon"},
 		"munin_master_allow":   {"type": "text", "description": "ip addresses (alternative hostname) of the munin master node"},
-		"ns_urls":              {"type": "text", "description": "URLs of an ZIP archive which contains DNS zone information"}
+		"ns_urls":              {"type": "text", "description": "URLs of an ZIP archive which contains DNS zone information"},
+		"disable_glue_check":   {"type": "bool", "description": "Disable glue-record cron check"}
 	}
 }
